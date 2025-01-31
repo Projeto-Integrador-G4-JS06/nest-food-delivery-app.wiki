@@ -38,7 +38,9 @@
 
 ### 3. Tecnologias Utilizadas
  
-<br> 
+<br>
+
+<div align="center">
 
 | Item                      | Tecnologia         |
 |---------------------------|--------------------|
@@ -50,6 +52,8 @@
 | **Deploy**                | Render             |
 | **Documentação da API**   | Swagger           |
 | **Banco de dados da nuvem**| PostgreSQL             |
+
+</div>
 
 <br>
 
