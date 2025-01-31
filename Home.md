@@ -145,21 +145,21 @@ Produtos podem ter os status: “Disponível“ ou “Indisponível“.
 
 
 
-## 3️⃣Pedidos e Carrinho (Sem entidade no banco)
+## 3️⃣ Pedidos e Carrinho (Sem entidade no banco)
  
 
 O carrinho de compras pode ser gerenciado no Front-end ou em cache (Redis, por exemplo);
 
 Os pedidos podem ser processados via API e registrados externamente (exemplo: Firebase, planilhas, ou mesmo apenas um log de transações).
 
-## 4️⃣Regras para Categorias
+## 4️⃣ Regras para Categorias
  
 
 Categorias devem ser pré-definidas pelo administrador, sem que o fornecedor possa cadastrar novas categorias. Na falta de categorias disponíveis, o fornecedor deverá entrar em contato com o fornecedor, ou então selecionar a opção: “Outros“;
 
 Um produto pode pertencer a apenas uma categoria.
 
-## 5️⃣Pagamento e Entrega
+## 5️⃣ Pagamento e Entrega
  
 
 (Implementação futura) Os pagamentos podem ser integrados a serviços como Stripe ou Mercado Pago;
@@ -241,6 +241,6 @@ A recomendação apresentada na aba de Alimentos Saudáveis é baseada no cálcu
 ## Materias Adicionais
 
 
-- Leia com mais detalhes a [Regra de Negocio](https://fog-anise-26d.notion.site/Regra-de-Neg-cio-Plataforma-de-Delivery-de-Alimentos-Saud-veis-PedeA-18a53f6254db810486b9da7e78768beb) do nosso Projeto
+- Leia com mais detalhes a [Regra de Negócio](https://fog-anise-26d.notion.site/Regra-de-Neg-cio-Plataforma-de-Delivery-de-Alimentos-Saud-veis-PedeA-18a53f6254db810486b9da7e78768beb) do nosso Projeto
 
 - Confira o Projeto no [Render](https://nest-food-delivery-app.onrender.com/swagger)
