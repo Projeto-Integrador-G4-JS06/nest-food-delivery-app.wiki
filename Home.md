@@ -161,7 +161,7 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 
 <br>
 
-* (Implementação futura) Os pagamentos podem ser integrados a serviços como **[Stripe](https://stripe.com/en-br)** ou **[Mercado Pago]**(https://www.mercadopago.com.br/);
+* **(Implementação futura)** Os pagamentos podem ser integrados a serviços como **[Stripe](https://stripe.com/en-br)** ou **[Mercado Pago](https://www.mercadopago.com.br/)**;
 
 * O endereço de entrega será inserido pelo usuário no momento do cadastro da conta. Pensa-se, como implementação futura, dar a opção para que o usuário possa cadastrar mais endereços de entrega. A informação inserida nesta etapa será armazenada no Banco de Dados na tabela “tb_usuarios“.
 
