@@ -249,7 +249,7 @@ O sistema permite o cadastro do usuário como cliente ou fornecedor. Fornecedore
 
 ---
 
-## Materias Adicionais
+## Materiais Adicionais
 
 <br>
 
